@@ -1,7 +1,7 @@
 """Visualització final (pacient i metge) dels resultats de codi.ipynb.
 
 Cal haver executat codi.ipynb fins al final (genera net/models_m3.joblib i net/resultats_m4.joblib).
-Executar amb:  streamlit run app.py
+Executar amb:  streamlit run ballesteros_mas_app.py
 """
 import joblib
 import numpy as np
